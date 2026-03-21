@@ -4,7 +4,6 @@ const func = () => {
   let y = 20
 
   console.log(sum(x, y))
-
   debugger;
   x = 20;
   y = 30;
